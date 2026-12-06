@@ -117,16 +117,19 @@ Linux hardening, reverse proxies, TLS, monitoring, backups. The part nobody sees
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=evixorg&show_icons=true&hide_border=true&title_color=ffffff&icon_color=ffffff&text_color=9a9aa8&bg_color=00000000&include_all_commits=true&count_private=true" alt="stats">
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=evixorg&layout=compact&hide_border=true&title_color=ffffff&text_color=9a9aa8&bg_color=00000000&langs_count=8" alt="top langs">
+<img src="assets/stats.svg" alt="GitHub stats" width="860">
 
 <br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=evixorg&hide_border=true&background=00000000&stroke=2a2a33&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=9a9aa8&dates=5a5a66&currStreakNum=ffffff&sideNums=ffffff" alt="streak">
+<img src="https://streak-stats.demolab.com/?user=evixorg&hide_border=true&background=00000000&stroke=2a2a33&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=9a9aa8&dates=5a5a66&currStreakNum=ffffff&sideNums=ffffff" alt="streak">
 
 <br><br>
 
-<img src="https://github-profile-trophy.vercel.app/?username=evixorg&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="trophies">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evixorg/evixorg/output/snake.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/evixorg/evixorg/output/snake-light.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/evixorg/evixorg/output/snake.svg">
+</picture>
 
 </div>
 
