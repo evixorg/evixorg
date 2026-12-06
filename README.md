@@ -116,7 +116,7 @@ Linux hardening, reverse proxies, TLS, monitoring, backups. The part nobody sees
 
 <br>
 
-<img src="https://streak-stats.demolab.com/?user=evixorg&hide_border=true&background=00000000&stroke=2a2a33&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=9a9aa8&dates=5a5a66&currStreakNum=ffffff&sideNums=ffffff" alt="streak">
+<img src="https://streak-stats.demolab.com/?user=evixorg&hide_border=true&background=0d1117&stroke=2a2a33&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=9a9aa8&dates=5a5a66&currStreakNum=ffffff&sideNums=ffffff&border_radius=12" alt="streak">
 
 <br><br>
 
