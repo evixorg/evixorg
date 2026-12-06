@@ -43,10 +43,6 @@
 
 <img src="assets/icons.svg" alt="stack" width="834">
 
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=php,go,python,js,ts,linux,docker,git,nginx,mysql,redis,bash&theme=dark&perline=12" alt="stack">
-
 </div>
 
 <br>
