@@ -27,9 +27,9 @@
 
 ```console
 ➜  ~ whoami
-乇√ﾉﾒ — backend & infrastructure engineer, founder of NineStack.
-   I build things that stay up: bots, gateways, streaming, and the
-   boring plumbing that makes them fast.
+乇√ﾉﾒ — fullstack engineer & infrastructure admin, founder of NineStack.
+   Front to back, shell to browser: I build things that stay up —
+   bots, gateways, streaming, and the boring plumbing that makes them fast.
 
 ➜  ~ cat philosophy.txt
 "Ship it small, ship it fast, then make it unbreakable."
@@ -41,40 +41,21 @@
 
 <div align="center">
 
-<img src="assets/icons.svg" alt="stack" width="834">
+**FullStack — every layer, every language**
 
-</div>
+<img src="assets/stack-langs.svg" alt="languages" width="814">
 
 <br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="assets/stack-infra.svg" alt="infrastructure" width="814">
 
-**Languages**
+<br><br>
 
-![PHP](https://img.shields.io/badge/PHP-000?style=flat-square&logo=php&logoColor=white)
-![Go](https://img.shields.io/badge/Go-000?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000?style=flat-square&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-000?style=flat-square&logo=gnubash&logoColor=white)
+**Editor & Motion**
 
-</td>
-<td width="50%" valign="top">
+<img src="assets/stack-editor.svg" alt="editor" width="814">
 
-**Infra & Data**
-
-![Linux](https://img.shields.io/badge/Linux-000?style=flat-square&logo=linux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker&logoColor=white)
-![Caddy](https://img.shields.io/badge/Caddy-000?style=flat-square&logo=caddy&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-000?style=flat-square&logo=nginx&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-000?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-000?style=flat-square&logo=redis&logoColor=white)
-
-</td>
-</tr>
-</table>
+</div>
 
 <br>
 
@@ -120,69 +101,6 @@ Linux hardening, reverse proxies, TLS, monitoring, backups. The part nobody sees
 <a href="https://github.com/evixorg/v2ary_bot_V2">
   <img src="https://img.shields.io/badge/Open_repository-000000?style=for-the-badge&logo=github&logoColor=white" alt="V2ray repository">
 </a>
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-
-🎬 **movra-stream**
-
-<sub>MTProto streaming gateway</sub>
-
-<sub>⏳ `Coming soon`</sub>
-
-</td>
-<td width="33%" align="center" valign="top">
-
-🧠 **hermes-stack**
-
-<sub>Agent + routers stack</sub>
-
-<sub>⏳ `Coming soon`</sub>
-
-</td>
-<td width="33%" align="center" valign="top">
-
-🎵 **MusicPlayer**
-
-<sub>Telegram music bot</sub>
-
-<sub>⏳ `Coming soon`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
-
-🤖 **telegram_selfbot**
-
-<sub>Automation toolkit</sub>
-
-<sub>⏳ `Coming soon`</sub>
-
-</td>
-<td width="33%" align="center" valign="top">
-
-📝 **register**
-
-<sub>Subdomain registry</sub>
-
-<sub>⏳ `Coming soon`</sub>
-
-</td>
-<td width="33%" align="center" valign="top">
-
-✨ **more soon**
-
-<sub>In the lab</sub>
-
-<sub>⏳ `Coming soon`</sub>
 
 </td>
 </tr>
