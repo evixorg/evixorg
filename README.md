@@ -122,8 +122,7 @@ Linux hardening, reverse proxies, TLS, monitoring, backups. The part nobody sees
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evixorg/evixorg/output/snake.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/evixorg/evixorg/output/snake-light.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/evixorg/evixorg/output/snake.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/evixorg/evixorg/output/snake-light.svg">
 </picture>
 
 </div>
