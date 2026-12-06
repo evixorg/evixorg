@@ -11,10 +11,15 @@
 <a href="https://t.me/NineStacktm">
   <img src="https://img.shields.io/badge/NineStack-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="NineStack">
 </a>
+<a href="https://evixdev.xyz">
+  <img src="https://img.shields.io/badge/About_Me-000000?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="About Me">
+</a>
+<a href="https://t.me/Iosevix1">
+  <img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+</a>
 <a href="https://github.com/evixorg?tab=repositories">
   <img src="https://img.shields.io/badge/Repositories-000000?style=for-the-badge&logo=github&logoColor=white" alt="Repositories">
 </a>
-<img src="https://img.shields.io/badge/Status-Building-000000?style=for-the-badge&logo=statuspage&logoColor=white" alt="Status">
 
 </div>
 
@@ -35,6 +40,10 @@
 ## `01` — Stack
 
 <div align="center">
+
+<img src="assets/icons.svg" alt="stack" width="834">
+
+<br><br>
 
 <img src="https://skillicons.dev/icons?i=php,go,python,js,ts,linux,docker,git,nginx,mysql,redis,bash&theme=dark&perline=12" alt="stack">
 
@@ -100,16 +109,88 @@ Linux hardening, reverse proxies, TLS, monitoring, backups. The part nobody sees
 
 <br>
 
-## `03` — Selected work
+## `03` — Projects
 
-| Project | What it is | Stack |
-| :--- | :--- | :--- |
-| **[movra-stream](https://github.com/Metixpro/movra-stream)** | High-concurrency zero-copy Telegram MTProto video streaming gateway with an Iran edge | `Go` `MTProto` |
-| **[hermes-stack](https://github.com/evixorg/hermes-stack)** | Hermes Agent + 9Router + OmniRouter on a free Hugging Face Space | `Python` `Docker` |
-| **[MusicPlayer](https://github.com/evixorg/MusicPlayer)** | Telegram music bot — streams, queues, live radios | `Python` `Pyrogram` |
-| **[v2ary_bot_V2](https://github.com/evixorg/v2ary_bot_V2)** | V2Ray account manager bot | `Python` |
-| **[telegram_selfbot](https://github.com/evixorg/telegram_selfbot)** | Selfbot toolkit for Telegram automation | `Python` |
-| **[register](https://github.com/evixorg/register)** | `.is-a.dev` subdomain registry | `JSON` `CI` |
+<table>
+<tr>
+<td width="100%" valign="top">
+
+### 🛰 V2ray — *live*
+
+**V2Ray account manager bot.** Provision, renew and hand out configs without touching a terminal — subscriptions, traffic accounting and panel sync in one Telegram bot.
+
+`Python` · `Telegram` · `V2Ray`
+
+<a href="https://github.com/evixorg/v2ary_bot_V2">
+  <img src="https://img.shields.io/badge/Open_repository-000000?style=for-the-badge&logo=github&logoColor=white" alt="V2ray repository">
+</a>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+
+🎬 **movra-stream**
+
+<sub>MTProto streaming gateway</sub>
+
+<sub>⏳ `Coming soon`</sub>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+🧠 **hermes-stack**
+
+<sub>Agent + routers stack</sub>
+
+<sub>⏳ `Coming soon`</sub>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+🎵 **MusicPlayer**
+
+<sub>Telegram music bot</sub>
+
+<sub>⏳ `Coming soon`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+
+🤖 **telegram_selfbot**
+
+<sub>Automation toolkit</sub>
+
+<sub>⏳ `Coming soon`</sub>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+📝 **register**
+
+<sub>Subdomain registry</sub>
+
+<sub>⏳ `Coming soon`</sub>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+✨ **more soon**
+
+<sub>In the lab</sub>
+
+<sub>⏳ `Coming soon`</sub>
+
+</td>
+</tr>
+</table>
 
 <br>
 
@@ -139,7 +220,36 @@ Linux hardening, reverse proxies, TLS, monitoring, backups. The part nobody sees
 
 <div align="center">
 
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+### 🧩 NineStack
+
+Community & builds
+
 <a href="https://t.me/NineStacktm">
+  <img src="https://img.shields.io/badge/Join-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="NineStack">
+</a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### 🌐 evixdev.xyz
+
+Portfolio & about me
+
+<a href="https://evixdev.xyz">
+  <img src="https://img.shields.io/badge/Visit-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="evixdev.xyz">
+</a>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<a href="https://t.me/Iosevix1">
   <img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
 </a>
 <a href="https://github.com/evixorg">
