@@ -37,17 +37,17 @@
 <line x1="34" y1="164" x2="826" y2="164" stroke="#ffffff" stroke-opacity="0.08"/>
 <text x="34" y="192" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" letter-spacing="2.4" fill="#6a6a76">TOP LANGUAGES</text>
 <rect x="34" y="206" width="792" height="10" rx="5" fill="#ffffff" fill-opacity="0.07"/>
-<rect x="34.0" y="206" width="761.2" height="10" rx="5" fill="#ffffff" fill-opacity="0.95"/>
-<rect x="797.2" y="206" width="20.9" height="10" rx="5" fill="#d8d8e0" fill-opacity="0.82"/>
-<rect x="820.1" y="206" width="3.9" height="10" rx="5" fill="#b0b0bc" fill-opacity="0.69"/>
+<rect x="34.0" y="206" width="761.7" height="10" rx="5" fill="#ffffff" fill-opacity="0.95"/>
+<rect x="797.7" y="206" width="20.6" height="10" rx="5" fill="#d8d8e0" fill-opacity="0.82"/>
+<rect x="820.2" y="206" width="3.8" height="10" rx="5" fill="#b0b0bc" fill-opacity="0.69"/>
 <circle cx="38" cy="242" r="4" fill="#ffffff" fill-opacity="0.95"/>
 <text x="49" y="246" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" fill="#c8c8d2">Python</text>
 <text x="49" y="261" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" fill="#5a5a66">96.4%</text>
 <circle cx="302.0" cy="242" r="4" fill="#d8d8e0" fill-opacity="0.82"/>
 <text x="313.0" y="246" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" fill="#c8c8d2">Shell</text>
-<text x="313.0" y="261" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" fill="#5a5a66">2.9%</text>
+<text x="313.0" y="261" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" fill="#5a5a66">2.8%</text>
 <circle cx="566.0" cy="242" r="4" fill="#b0b0bc" fill-opacity="0.69"/>
 <text x="577.0" y="246" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" fill="#c8c8d2">Dockerfile</text>
 <text x="577.0" y="261" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" fill="#5a5a66">0.7%</text>
-<text x="34" y="286" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" fill="#3f3f47">updated 2026-12-06 21:45 UTC</text>
+<text x="34" y="286" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" fill="#3f3f47">updated 2026-12-06 21:49 UTC</text>
 </svg>
